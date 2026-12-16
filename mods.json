@@ -15,6 +15,17 @@
       "sha256": "6a8e6cbb7ca4f8e53424a8a40e7d8c7c53dc39b13e3a4da83bd5cfb921632ce3"
     },
     {
+      "id": "rf.kerbal-space-program",
+      "name": "Kerbal Space Program",
+      "author": "Zenith",
+      "version": "0.1.1",
+      "description": "KSP",
+      "kind": "game",
+      "download": "mods/rf.kerbal-space-program/rf.kerbal-space-program-0.1.1.spacemod",
+      "sha256": "b5c6fb3c06c0a116df60107c1ce1afe962d7dcdea365f9122f44ad30c32db2c1",
+      "icon": "mods/rf.kerbal-space-program/icon.png"
+    },
+    {
       "id": "rf.near-future-electrics",
       "name": "Near Future Electrics",
       "author": "CyntheSilly",
