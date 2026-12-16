@@ -11,7 +11,7 @@ root = pathlib.Path(__file__).resolve().parent.parent
 args = argparse.ArgumentParser()
 args.add_argument("file", type=pathlib.Path)
 args.add_argument("--icon", type=pathlib.Path)
-args.add_argument("--description")
+args.add_argument("--description", help='"" lists the mod without one')
 args = args.parse_args()
 
 with zipfile.ZipFile(args.file) as package:
@@ -44,7 +44,7 @@ entry = {
     "name": mod.get("name", mod_id),
     "author": mod.get("author", ""),
     "version": version,
-    "description": args.description or old.get("description") or pawns.get("description") or mod.get("description", ""),
+    "description": args.description if args.description is not None else old.get("description", pawns.get("description") or mod.get("description", "")),
     "kind": "code" if code else "game",
     "download": target.relative_to(root).as_posix(),
     "sha256": sha256,

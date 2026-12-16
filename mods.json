@@ -5,6 +5,46 @@
   },
   "mods": [
     {
+      "id": "rf.cyns-better-local-stars",
+      "name": "Cyns Better Local Stars",
+      "author": "CynTheSilly87",
+      "version": "0.1.1",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.cyns-better-local-stars/rf.cyns-better-local-stars-0.1.1.spacemod",
+      "sha256": "6a8e6cbb7ca4f8e53424a8a40e7d8c7c53dc39b13e3a4da83bd5cfb921632ce3"
+    },
+    {
+      "id": "rf.near-future-electrics",
+      "name": "Near Future Electrics",
+      "author": "CyntheSilly",
+      "version": "0.1.1",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.near-future-electrics/rf.near-future-electrics-0.1.1.spacemod",
+      "sha256": "c5ad014c921027b7fd50289288669d053783a1e92fb19360a0a0beb87e96bc76"
+    },
+    {
+      "id": "rf.near-future-propulsion",
+      "name": "Near Future propulsion (Fixed)",
+      "author": "CynTheSilly87",
+      "version": "0.4.7",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.near-future-propulsion/rf.near-future-propulsion-0.4.7.spacemod",
+      "sha256": "70465f6d875e428daf44f8d6bfdb239199be425ebeb9bf51bd8004f74d83896a"
+    },
+    {
+      "id": "rf.near-future-utility",
+      "name": "Near Future Utility",
+      "author": "CynTheSilly87",
+      "version": "0.1.0",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.near-future-utility/rf.near-future-utility-0.1.0.spacemod",
+      "sha256": "2efb42e2ea3a1edf706c4d2276d3ddadf74fdc2d1ec14a93a5ac6eb5f6e8a590"
+    },
+    {
       "id": "pawn.alcubierre",
       "name": "Pawns Hard(ish) Sci fi Mod",
       "author": "Pawn",
@@ -14,6 +54,26 @@
       "download": "mods/pawn.alcubierre/pawn.alcubierre-0.3.0.spacemod",
       "sha256": "85b9dba5afb7b7a990e44aa547965009bafd04ab5d54982f90cd5ebac1c04eb6",
       "icon": "mods/pawn.alcubierre/icon.png"
+    },
+    {
+      "id": "rf.project-hail-mary-expansion",
+      "name": "Project Hail Mary Expansion",
+      "author": "CynTheSilly",
+      "version": "0.1.1",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.project-hail-mary-expansion/rf.project-hail-mary-expansion-0.1.1.spacemod",
+      "sha256": "82c0db51e529a2aacde70bf3a995921a3310a4cc24ea566d757eecd5cf936744"
+    },
+    {
+      "id": "rf.test",
+      "name": "Rigs EVIL Test stuff",
+      "author": "Rig",
+      "version": "0.4.0",
+      "description": "",
+      "kind": "game",
+      "download": "mods/rf.test/rf.test-0.4.0.spacemod",
+      "sha256": "7708bb45c157e20483a8a62528f2af69aa4c820c11b25ad4d997f4a246992249"
     }
   ]
 }
