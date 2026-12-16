@@ -48,11 +48,11 @@
       "id": "pawn.alcubierre",
       "name": "Pawns Hard(ish) Sci fi Mod",
       "author": "Pawn",
-      "version": "0.3.0",
-      "description": "Adds the Alcubierre warp drive, with the parts and fuel it needs. Fly slower or faster than light, jump to other stars straight from the map, and watch the bubble around your craft.",
+      "version": "0.4.1",
+      "description": "Adds the Alcubierre warp drive: fly slower or faster than light, and jump to other stars straight from the map. Also adds Von Neumann probes that refuel and repair your craft, strip mine whole planets, and build new craft in orbit while you watch.",
       "kind": "code",
-      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.3.0.spacemod",
-      "sha256": "85b9dba5afb7b7a990e44aa547965009bafd04ab5d54982f90cd5ebac1c04eb6",
+      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.4.1.spacemod",
+      "sha256": "df9ac581d772f2806274849365471aa0438f4caf755e9a7c4840a992dd70268a",
       "icon": "mods/pawn.alcubierre/icon.png"
     },
     {
