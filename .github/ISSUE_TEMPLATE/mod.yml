@@ -1,0 +1,25 @@
+name: Send in a mod
+description: For code mods and in-game mods. A person looks at every mod before it is added.
+title: "[Mod] "
+body:
+  - type: textarea
+    id: file
+    attributes:
+      label: The mod
+      description: Put your .spacemod in a .zip (GitHub doesn't take .spacemod files) and drag it in here. Up to 25 MB.
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: What does it do?
+      description: One or two sentences. This is what people read in the marketplace.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Whose is it?
+      options:
+        - label: I made this mod, or I have the maker's OK. The pictures and code in it are mine or may be used.
+          required: true

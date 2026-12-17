@@ -13,7 +13,7 @@ manager still asks before a mod's code runs.
 
 ## Sending in a mod
 
-Not open yet.
+Use [this form](../../issues/new?template=mod.yml). A person looks at every mod before it is added, so it can take a while.
 
 ## How it works
 

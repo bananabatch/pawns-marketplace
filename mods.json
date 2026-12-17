@@ -59,11 +59,11 @@
       "id": "pawn.alcubierre",
       "name": "Pawns Hard(ish) Sci fi Mod",
       "author": "Pawn",
-      "version": "0.4.1",
-      "description": "Adds the Alcubierre warp drive: fly slower or faster than light, and jump to other stars straight from the map. Also adds Von Neumann probes that refuel and repair your craft, strip mine whole planets, and build new craft in orbit while you watch.",
+      "version": "0.6.1",
+      "description": "Adds the Alcubierre Drive, a warp drive that folds space around your craft. Runs below light speed on Unobtainium Generators, or faster than light with a Negative Mass Extractor burning Handwavium-420, or Enriched Handwavium for trips across the galaxy. Also adds the Von Neumann Probe Bay: send a probe to any planet, moon or asteroid with solid ground and it builds a copy that flies back and refills your tanks. Probes can also strip mine a body, repair your craft and build a new one in orbit while you watch. Relativistic Kinetic Kill Vehicles: launch them from the RKKV Hangar, or have your probes turn an asteroid into 20 of them or one large one, then pick your targets on the map and watch what they do to a planet. New: the Photoid Slinger. Fire a Photoid at a star, below light speed or faster, and watch the star flare up and scorch its planets, or go supernova. Needs Pawns Mod Loader for the drive, the probes, the RKKVs and the Photoids to work; the parts load either way.",
       "kind": "code",
-      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.4.1.spacemod",
-      "sha256": "df9ac581d772f2806274849365471aa0438f4caf755e9a7c4840a992dd70268a",
+      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.6.1.spacemod",
+      "sha256": "ea6aab162e9e67bcb32113f99cc0b031f0726d068d966a382ea3793be74c79f1",
       "icon": "mods/pawn.alcubierre/icon.png"
     },
     {
