@@ -59,11 +59,11 @@
       "id": "pawn.alcubierre",
       "name": "Pawns Hard(ish) Sci fi Mod",
       "author": "Pawn",
-      "version": "0.6.1",
-      "description": "Adds the Alcubierre Drive, a warp drive that folds space around your craft. Runs below light speed on Unobtainium Generators, or faster than light with a Negative Mass Extractor burning Handwavium-420, or Enriched Handwavium for trips across the galaxy. Also adds the Von Neumann Probe Bay: send a probe to any planet, moon or asteroid with solid ground and it builds a copy that flies back and refills your tanks. Probes can also strip mine a body, repair your craft and build a new one in orbit while you watch. Relativistic Kinetic Kill Vehicles: launch them from the RKKV Hangar, or have your probes turn an asteroid into 20 of them or one large one, then pick your targets on the map and watch what they do to a planet. New: the Photoid Slinger. Fire a Photoid at a star, below light speed or faster, and watch the star flare up and scorch its planets, or go supernova. Needs Pawns Mod Loader for the drive, the probes, the RKKVs and the Photoids to work; the parts load either way.",
+      "version": "0.9.0",
+      "description": "Adds the Alcubierre Drive, a warp drive that folds space around your craft. Runs below light speed on Unobtainium Generators, or faster than light with a Negative Mass Extractor burning Handwavium-420, or Enriched Handwavium for trips across the galaxy. Also adds the Von Neumann Probe Bay: send a probe to any planet, moon or asteroid with solid ground and it builds a copy that flies back and refills your tanks. Probes can also strip mine a body, repair your craft and build a new one in orbit while you watch. Relativistic Kinetic Kill Vehicles: launch them from the RKKV Hangar, or have your probes turn an asteroid into 20 of them or one large one, then pick your targets on the map and watch what they do to a planet. The Photoid Slinger: fire a Photoid at a star, below light speed or faster, and watch the star flare up and scorch its planets, or go supernova. False vacuum decay units. Set one off and a bubble of broken space grows at the speed of light and crushes whatever it reaches. Handwavium stabilises it at the size you pick, and the runaway version never stops. Fly in with an FTL drive to see what it made of the star systems inside. Krasnikov tubes. Lay a line of rings behind your craft, fly in and pick where to get out, one way or two way, with a supercharged version that reaches other stars. Build stations on the rings with construction drones, let your probes build FTL mining ships or your own design, and go a billion light-years on one unit of Pure Handwavium. The drive has a new look that bends the space around it, and a setting makes it destructive. New: fusion power. Three kinds of fusion reactor with their fuel tanks, fold-out radiators and a liquid droplet radiator, the Daedalus and Frost fusion engines, a fusion RCS, and the stock Tern burns D-T. Laser sails: a Laser Hangar or a Fusion Array on the ground beams your sail toward a planet or a nearby star. And Casaba howitzers that fire nuclear shaped charges. Needs Pawns Mod Loader for all of this to work; the parts load either way.",
       "kind": "code",
-      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.6.1.spacemod",
-      "sha256": "ea6aab162e9e67bcb32113f99cc0b031f0726d068d966a382ea3793be74c79f1",
+      "download": "mods/pawn.alcubierre/pawn.alcubierre-0.9.0.spacemod",
+      "sha256": "f37592ff082c79b83ff589b757498683382c4ca41f575f198a17dc06cbc74d26",
       "icon": "mods/pawn.alcubierre/icon.png"
     },
     {
@@ -85,6 +85,16 @@
       "kind": "game",
       "download": "mods/rf.test/rf.test-0.4.0.spacemod",
       "sha256": "7708bb45c157e20483a8a62528f2af69aa4c820c11b25ad4d997f4a246992249"
+    },
+    {
+      "id": "misty.ui-tweaks",
+      "name": "UI Tweaks",
+      "author": "Misty",
+      "version": "0.1.0",
+      "description": "Change the builder's background: pick a solid colour or your own picture, choose how it fills the screen and how dark it is, and hide the grid if you like. A BG button in the top right of the builder opens the settings.",
+      "kind": "code",
+      "download": "mods/misty.ui-tweaks/misty.ui-tweaks-0.1.0.spacemod",
+      "sha256": "b872eae794701afb8025a46ad87b5cd5b47bbd1403479f110cf992c1c51075db"
     }
   ]
 }
