@@ -16,6 +16,17 @@
       "sha256": "6a8e6cbb7ca4f8e53424a8a40e7d8c7c53dc39b13e3a4da83bd5cfb921632ce3"
     },
     {
+      "id": "dima.nolimits",
+      "name": "Dima No Limits",
+      "author": "дима",
+      "version": "0.1.0",
+      "description": "Makes parts much bigger than the game allows: the size limits in the builder and in the part editor go up to 100 trillion km. If you remove the mod, parts that are too big shrink back to the game's own limit.",
+      "kind": "code",
+      "download": "mods/dima.nolimits/dima.nolimits-0.1.0.spacemod",
+      "sha256": "3de2fe3208d0cfd0ad962546bf365dcf0567026f2ee389fd5d2b33cc07d5e385",
+      "icon": "mods/dima.nolimits/icon.png"
+    },
+    {
       "id": "rf.kerbal-space-program",
       "name": "Kerbal Space Program",
       "author": "Zenith",
