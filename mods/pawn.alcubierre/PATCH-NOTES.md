@@ -2,6 +2,15 @@
 
 Made by Pawn, a modder. Pawn is **not** one of the Rocket Foundry developers, so please send bugs in this mod to Pawn and not to them.
 
+## 0.15.2 (31 December 2026)
+
+A small update that only fixes effects on planets.
+
+**Fixed**
+- Ash and smoke no longer float above a planet. They lie on the real ground now, with its hills and craters, also when you zoom in on the map.
+- When several weapons hit in the same second, every hit leaves its own ash.
+- RKKV hits sit on the real ground, and antimatter blasts reach all the way down to it.
+
 ## 0.15.1 (30 December 2026)
 
 This is the big mega structures update. Coming from 0.14.0 you get everything below.
