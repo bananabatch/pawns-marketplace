@@ -1,7 +1,7 @@
 {
   "loader": {
     "version": "1.5.4",
-    "page": "https://github.com/bananabatch/Pawns-Mod-loader/releases"
+    "page": "https://github.com/bananabatch/Pawns-Mod-loader/releases/latest"
   },
   "testBuild": "https://github.com/bananabatch/pawns-marketplace/releases/download/test-build/test-build",
   "mods": [
