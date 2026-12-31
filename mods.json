@@ -1,9 +1,12 @@
 {
   "loader": {
-    "version": "1.5.4",
+    "version": "1.5.5",
     "page": "https://github.com/bananabatch/Pawns-Mod-loader/releases/latest"
   },
   "testBuild": "https://github.com/bananabatch/pawns-marketplace/releases/download/test-build/test-build",
+  "testBuilds": [
+    "https://github.com/bananabatch/pawns-marketplace/releases/download/test-build/early-build"
+  ],
   "mods": [
     {
       "id": "rf.cyns-better-local-stars",
