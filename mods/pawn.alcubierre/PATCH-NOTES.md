@@ -2,6 +2,15 @@
 
 Made by Pawn, a modder. Pawn is **not** one of the Rocket Foundry developers, so please send bugs in this mod to Pawn and not to them.
 
+## 0.15.3 (31 December 2026)
+
+A small update that fixes Dyson swarms you could not see.
+
+**Fixed**
+- You can see Dyson swarms on the map at every star now, not only at the star you are at. That also goes for their dish and their giant beam.
+- A Dyson swarm no longer disappears after its giant beam was fired at another star.
+- Dyson swarms and other big effects stay in the right place when you zoom out very far in flight.
+
 ## 0.15.2 (31 December 2026)
 
 A small update that only fixes effects on planets.
