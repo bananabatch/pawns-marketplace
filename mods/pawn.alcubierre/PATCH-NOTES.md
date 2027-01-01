@@ -2,6 +2,17 @@
 
 Made by Pawn, a modder. Pawn is **not** one of the Rocket Foundry developers, so please send bugs in this mod to Pawn and not to them.
 
+## 0.16.1 (1 January 2027)
+
+A small update that fixes bombs.
+
+**Fixed**
+- Your own bombs, missiles and RKKVs reach a planet again when you have a base or a craft with a laser, interceptors or flak on guard there. Before, your own defenses shot them down.
+- Defenses still stop what is aimed at the craft they are on, and everything from craft on your blacklist.
+
+**New**
+- A switch in the mod's settings lets your defenses stop your own weapons too, to try them out.
+
 ## 0.16.0 (31 December 2026)
 
 The weapons update.
