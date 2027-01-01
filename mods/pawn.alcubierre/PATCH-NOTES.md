@@ -2,6 +2,49 @@
 
 Made by Pawn, a modder. Pawn is **not** one of the Rocket Foundry developers, so please send bugs in this mod to Pawn and not to them.
 
+## 0.16.0 (31 December 2026)
+
+The weapons update.
+
+**Orion drives**
+- Orion Drive: throws fusion charges out behind it, lights them with one giant laser and rides on the blasts, up to 10% of light speed. It needs an aneutronic reactor and a Fusion Weapon Stockpiler.
+- Orion Drive (original): no laser, no reactor, a small stockpile of its own. A good first one.
+- Seven sizes of charge, from 500 t to 1 Mt. The menu shows how hard each one pushes your craft.
+
+**Nuclear bombs**
+- Three sizes up to 100 Mt, standard or pure fusion. Pure fusion leaves no radiation behind.
+- Salt them with sodium (a day, extreme), zinc (about a year) or cobalt (100 years).
+- Two bomb bays, one in the hull and one under it, both also with a heat shield. Drop one or a whole row, and see where it comes down.
+- Dirty canisters: a small blast, and radiation for two years.
+
+**MIRV**
+- 1 to 12 warheads: standard, pure fusion or dirty.
+- Pick the targets on the map before you launch. Only places your path can reach work, and the map shows them.
+- For the Missile Pod and the Antimatter Hanger, and as the MIRV Stage on top of any rocket.
+
+**Nerve agent, EPAX-200 and the MOPP suit**
+- Nerve Barrel, Penetrator missiles that only go for the crew, and a dispersal device for rockets.
+- Two super weapons: the Planetary cleanser poisons all of the air of a planet, EPAX-200 kills what lives on it. The land turns gray and the cities go dark.
+- The MOPP suit protects against radiation, nerve agent and EPAX-200. Every astronaut has one.
+- Standard nuclear blasts leave radiation on the ground now. Don't stay there without the suit.
+
+**Also new**
+- Nuclear blasts in space have a new look.
+- The parts of this mod have their own tabs in the builder: drives, fuel, power, weapons, super weapons and utility.
+- New research and contracts for all of it in career mode.
+
+**O'Neill cylinders** (an idea by Cyn)
+- Pack up to four tubes tight round each main tube. Pick how many in the builder, and give each one its own hull.
+- Put as many cylinders together as you like: behind each other, and on both sides with struts.
+- Three new presets: Tube bundle, Long ship and Five cylinders.
+- Their material can come from several mined planets.
+- The large Crunch Drive lets its heat out in two glowing loops, like the small one. They bend back when it flies fast.
+
+**Fixed**
+- Parts that you built on at an angle, or that sit behind a hinge, open and fire where they are. Before, an opened Laser Hangar could float far beside its base. The same goes for every other hangar, launcher and drive of this mod.
+- Hangars and drives that you stretched by hand look right when they open.
+- The text about your drive is gone when you hide the interface for a picture.
+
 ## 0.15.3 (31 December 2026)
 
 A small update that fixes Dyson swarms you could not see.
